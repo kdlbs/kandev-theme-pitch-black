@@ -1,0 +1,16 @@
+id: pitch-black
+api_version: 2
+version: 1.1.2
+display_name: Pitch black
+author: Pitch black contributors
+description: Pure black backgrounds with warm gray text, quiet borders, and muted colors.
+categories: [theme]
+distribution:
+  schema_version: 1
+  kind: theme
+  license: MIT
+themes:
+  - key: black
+    label: Pitch black
+    base: dark
+    path: themes/black.json
